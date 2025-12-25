@@ -1,16 +1,35 @@
-# React + Vite
+# 🏡 Estate - Real Estate React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Estate is a modern **Real Estate web application** built with **React, Vite, and Tailwind CSS**.  
+It delivers a responsive, smooth, and production‑ready user experience with a polished navigation system.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- ⚡ Fast build & hot reload with **Vite**
+- 🎨 Styled using **Tailwind CSS**
+- 📱 Fully responsive (desktop + mobile)
+- 🧭 Modern Navbar with scroll‑based background change
+- 🎬 Smooth animations & transitions
+- 🔒 Accessibility‑friendly components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📦 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 18**
+- **Vite**
+- **Tailwind CSS**
+- **JavaScript (ES6+)**
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/your-username/Estate.git
+cd Estate
+```
